@@ -1,0 +1,7 @@
+*.weights
+*.avi
+*.mp4
+*.pt
+__pycache__/
+.vs/
+.idea/
